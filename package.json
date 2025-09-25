@@ -1,0 +1,29 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "Prosta, ale nowoczesna strona internetowa dla fikcyjnej agencji reklamowej. Projekt został stworzony jako demonstracja umiejętności z zakresu front-endu i zmodernizowany z użyciem nowoczesnych technologii webowych, koncentrując się na czystym kodzie i interaktywności.",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r-zab/agencja-reklamowa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/r-zab/agencja-reklamowa/issues"
+  },
+  "homepage": "https://github.com/r-zab/agencja-reklamowa#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.2"
+  }
+}
